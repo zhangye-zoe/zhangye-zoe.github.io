@@ -1119,7 +1119,7 @@ a {
   border: 1px solid #dce6f3; border-radius: 9px;
   background: var(--accent-soft); color: #45638e;
 }
-.site-footer-mark svg { width: 22px; height: 22px; }
+.site-footer-mark svg { display: block; width: 22px; height: 22px; max-width: 22px; max-height: 22px; flex: none; }
 .site-footer-title {
   font-size: 15px; font-weight: 700; color: var(--primary-color);
   text-decoration: none; letter-spacing: -.015em;
